@@ -23,7 +23,7 @@
 1. It's AS simple AS aliasing
 1. Even more aliasing
 
-## Sorting, grouping and joins
+## Sorting, Grouping and Joins
 1. ORDER BY
 1. Sorting single columns
 1. Sorting single columns (DESC)
