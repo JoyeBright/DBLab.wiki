@@ -24,9 +24,9 @@
 1. Even more aliasing
 
 ## Sorting, grouping and joins
-ORDER BY
-Sorting single columns
-Sorting single columns (DESC)
-Sorting multiple columns
-GROUP BY
-HAVING
+1. ORDER BY
+1. Sorting single columns
+1. Sorting single columns (DESC)
+1. Sorting multiple columns
+1. GROUP BY
+1. HAVING
