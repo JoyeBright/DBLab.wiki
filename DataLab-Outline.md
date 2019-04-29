@@ -1,3 +1,3 @@
 * Introduction to Databases
 * [Intro to SQL for Data Science](https://github.com/JoyeBright/DBLab/wiki/Intro-to-SQL-for-Data-Science)
-* [Joining Data in SQL]()
+* [Joining Data in SQL](https://github.com/JoyeBright/DBLab/wiki/Joining-Data-in-SQL)
