@@ -4,3 +4,5 @@
 1. Self Join
 1. Case When and Then
 1. Into Command
+
+## Outer joins and cross joins
