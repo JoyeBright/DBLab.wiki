@@ -1,1 +1,5 @@
-s
+## Introduction to Joins
+1. Inner Join
+1. Inner Join via Using
+1. Self Join
+1. Case When and Then
