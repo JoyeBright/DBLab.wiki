@@ -3,3 +3,4 @@
 1. Inner Join via Using
 1. Self Join
 1. Case When and Then
+1. Into Command
