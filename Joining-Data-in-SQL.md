@@ -6,5 +6,6 @@
 1. Into Command
 
 ## Outer joins and cross joins
-1. Left and Right Joins
+1. Left Join
+1. Right Join
 1. Full Join
