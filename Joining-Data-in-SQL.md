@@ -9,3 +9,4 @@
 1. Left Join
 1. Right Join
 1. Full Join
+1. Cross Join
